@@ -3,13 +3,12 @@
 
 Summary: DOS Emulator
 Name: dosbox-x
-Version: 2026.08.02
-License: GPLv2+
+Version: 2026.12.01
+Release: 1
+License: GPL-2.0-or-later
 Group: Emulators
-Release: 5
 Url: https://dosbox-x.com
 Source0: https://github.com/joncampbell123/dosbox-x/archive/refs/tags/%{name}-%{name}-v%{version}.tar.gz
-Patch0: dosbox-x-ffmpeg9-sample-fmts.patch
 BuildRequires: autoconf
 BuildRequires: automake
 BuildRequires: chrpath
@@ -46,9 +45,9 @@ BuildRequires: pkgconfig(zlib)
 %rename dosbox
 
 %description
-This is a DOS emulator, emulating 286/386 CPUs, filesystems, XMS/EMS, various
+This is a DOS emulator, emulating 286/386 CPUs, file-systems, XMS/EMS, various
 graphics cards and sound cards. It is a fork of DOSBox that tries to modernize
-the codebase and add new features.
+the code base and add new features.
 
 %files
 %license COPYING
